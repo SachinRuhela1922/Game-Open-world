@@ -1,0 +1,224 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc4d4cf606f063e45b4529b6744bd302, type: 3}
+  m_Name: ForestBake
+  m_EditorClassIdentifier: Assembly-CSharp::OpenWorldDriver.ForestBakeData
+  entries:
+  - name: log_11
+    kind: 2
+    height: 0.56775373
+    radius: 3.3175182
+    trunkRadius: 0.23222628
+    lod0: {fileID: 4300000, guid: c0c112ae33632c8498b86f864fa3c41f, type: 2}
+    lod1: {fileID: 0}
+    lod2: {fileID: 0}
+    bark: {fileID: 2100000, guid: b5ae7269f1d646948b75b0c8b97f772b, type: 2}
+    leaves: {fileID: 2100000, guid: b5ae7269f1d646948b75b0c8b97f772b, type: 2}
+    impostor: {fileID: 0}
+  - name: log.001_12
+    kind: 2
+    height: 0.67748797
+    radius: 3.5034742
+    trunkRadius: 0.24524319
+    lod0: {fileID: 4300000, guid: ade30b4646d0fa54aa11f12772bc7c5a, type: 2}
+    lod1: {fileID: 0}
+    lod2: {fileID: 0}
+    bark: {fileID: 2100000, guid: b5ae7269f1d646948b75b0c8b97f772b, type: 2}
+    leaves: {fileID: 2100000, guid: b5ae7269f1d646948b75b0c8b97f772b, type: 2}
+    impostor: {fileID: 0}
+  - name: log.002_13
+    kind: 2
+    height: 0.6499379
+    radius: 3.580331
+    trunkRadius: 0.25062317
+    lod0: {fileID: 4300000, guid: 609501e6db4d26944a2448045682c48c, type: 2}
+    lod1: {fileID: 0}
+    lod2: {fileID: 0}
+    bark: {fileID: 2100000, guid: b5ae7269f1d646948b75b0c8b97f772b, type: 2}
+    leaves: {fileID: 2100000, guid: b5ae7269f1d646948b75b0c8b97f772b, type: 2}
+    impostor: {fileID: 0}
+  - name: FlorasynthTree.001_branches_2
+    kind: 0
+    height: 12.663436
+    radius: 4.3126416
+    trunkRadius: 0.30188492
+    lod0: {fileID: 4300000, guid: 2d2214e94e4191341ba65e8b021feaf4, type: 2}
+    lod1: {fileID: 4300000, guid: e6a8a48225eeb09479af319493cf9847, type: 2}
+    lod2: {fileID: 4300000, guid: e461ce8d43d71374c82f2836549a1d6d, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: dbfa32912400a1e4fb10f003a4f23ea1, type: 2}
+  - name: FlorasynthTree.002_branches_5
+    kind: 0
+    height: 12.576492
+    radius: 4.592239
+    trunkRadius: 0.32145673
+    lod0: {fileID: 4300000, guid: 955312526232c6a4e8a2d70e916eb6b5, type: 2}
+    lod1: {fileID: 4300000, guid: f3c5a177493dc2748ba558191ffa4fd0, type: 2}
+    lod2: {fileID: 4300000, guid: 6d9ac7885f4a6094d875fbf9f75faa58, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 99a4fc7c3c91dee42b014a52d749909c, type: 2}
+  - name: FlorasynthTree_branches_7
+    kind: 0
+    height: 12.232853
+    radius: 4.01521
+    trunkRadius: 0.28106472
+    lod0: {fileID: 4300000, guid: 7a82ecb31ef80044b9b371dc099d81f9, type: 2}
+    lod1: {fileID: 4300000, guid: 9174f04f48017ff419007c02f4e5825c, type: 2}
+    lod2: {fileID: 4300000, guid: 9fa332e30619ef144b58496b823a391d, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 05e5f06e187f4964c94713586136fc02, type: 2}
+  - name: Ponderosa Pine seedling.001_branches_19
+    kind: 0
+    height: 9.106289
+    radius: 2.7299242
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 28f13f219aba3084db38a187103c605d, type: 2}
+    lod1: {fileID: 4300000, guid: fbd20d076e5f7c2438c2a0767d3c9841, type: 2}
+    lod2: {fileID: 4300000, guid: 88c2d3f6fc88fea4a9e6b19663078b6b, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 5b213c0624f6d434db8b3173728a52be, type: 2}
+  - name: Ponderosa Pine seedling.005_branches_31
+    kind: 0
+    height: 8.733543
+    radius: 2.611863
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 2e2187dfc20d96c47b5d48fa41e38e21, type: 2}
+    lod1: {fileID: 4300000, guid: 39baaa87eb9c70b4890290edfc7f8480, type: 2}
+    lod2: {fileID: 4300000, guid: 2c179acbfd1cb6641a3d85c704f202ac, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 45ec44bfa3a8ebe4892aaf8b714031f3, type: 2}
+  - name: Ponderosa Pine seedling_branches_208
+    kind: 0
+    height: 8.616141
+    radius: 2.5723286
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 162847d5ad2dae4469d855324b23757b, type: 2}
+    lod1: {fileID: 4300000, guid: d1f1594c7d20eff4fa34fcd1d492e797, type: 2}
+    lod2: {fileID: 4300000, guid: fe49997af36c2804687bca02776e5951, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 09bd6153ab71d35449e0f3b7b9d28e14, type: 2}
+  - name: Ponderosa Pine seedling.002_branches_22
+    kind: 0
+    height: 8.549064
+    radius: 2.6687007
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 7d8480574184562449c434a855ac96a4, type: 2}
+    lod1: {fileID: 4300000, guid: 33f70d72223494f4388364984f398b7d, type: 2}
+    lod2: {fileID: 4300000, guid: d95fe6cd22d894940930cd9012b2c771, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 2091dd32e22d5fa48b05c1111414a023, type: 2}
+  - name: Ponderosa Pine seedling.006_branches_34
+    kind: 0
+    height: 8.337902
+    radius: 2.6698112
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: ba8f86b4bf220d248bc074626f117939, type: 2}
+    lod1: {fileID: 4300000, guid: 9cff4888ce4fbff41a45e90e924e2677, type: 2}
+    lod2: {fileID: 4300000, guid: ae01e29a4168d704fb846a938e9e8418, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 65127b5aa5e26e3498ac2922b9be82a1, type: 2}
+  - name: Ponderosa Pine seedling.008_branches_40
+    kind: 0
+    height: 8.213869
+    radius: 2.715621
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 426054fa7cbd0694c85b9691f48510f9, type: 2}
+    lod1: {fileID: 4300000, guid: 5d13bd7317225ca428ec5fb4906e98a7, type: 2}
+    lod2: {fileID: 4300000, guid: 1662f7e96fc72564992e4508a38f4879, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: e16ac9664c1130d4484a8936dc980707, type: 2}
+  - name: Ponderosa Pine seedling.009_branches_43
+    kind: 0
+    height: 8.20089
+    radius: 2.4754164
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: f303f0e93ce6c544d83c8c12e4619f82, type: 2}
+    lod1: {fileID: 4300000, guid: b6f90a133b4f2f040bdc1b348e7739bc, type: 2}
+    lod2: {fileID: 4300000, guid: 7fa236483d06aca45a3d8fcf94ee9bd8, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: 71b55797e10b82f418e02262128f8d9b, type: 2}
+  - name: Ponderosa Pine seedling.013_branches_54
+    kind: 0
+    height: 8.055141
+    radius: 2.2288845
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 5ad4995470af27340a0e0853a1915758, type: 2}
+    lod1: {fileID: 4300000, guid: 9fdfd00a442d32743a16f43c76fdc5eb, type: 2}
+    lod2: {fileID: 4300000, guid: 2c9fcf923aad6de4baf3b109b56c532a, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: f1ed4dfa991667b498d0032833b96380, type: 2}
+  - name: Ponderosa Pine seedling.015_branches_60
+    kind: 0
+    height: 7.8715425
+    radius: 2.103149
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 929ddeb30e6e35e418854953db43bfbc, type: 2}
+    lod1: {fileID: 4300000, guid: 716ff3a7c0915aa478c51ed9da143173, type: 2}
+    lod2: {fileID: 4300000, guid: ecdb25d629d4fb64880f6d17794b69d2, type: 2}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 2100000, guid: fb96472973db99e46808a560820da1dd, type: 2}
+  - name: Ponderosa Pine seedling.028_branches_99
+    kind: 1
+    height: 4.546514
+    radius: 2.0382636
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: 1e76abc4c50ce3a4382947e4d3202aa7, type: 2}
+    lod1: {fileID: 4300000, guid: e23406f8c1cd31f41a65c925d9bf9f06, type: 2}
+    lod2: {fileID: 0}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 0}
+  - name: Ponderosa Pine seedling.038_branches_129
+    kind: 1
+    height: 4.3312845
+    radius: 2.0716887
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: e861bf551dde5944abc3ee710f7be726, type: 2}
+    lod1: {fileID: 4300000, guid: d4dc9e61d70f3c24da81aa8e76238691, type: 2}
+    lod2: {fileID: 0}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 0}
+  - name: Ponderosa Pine seedling.064_branches_203
+    kind: 1
+    height: 4.2852893
+    radius: 1.9760737
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: a7cdfecebb5e0ae45b8521d092e5b461, type: 2}
+    lod1: {fileID: 4300000, guid: 3c8a90d9b3c4de94688d0b9d539d0d75, type: 2}
+    lod2: {fileID: 0}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 0}
+  - name: Ponderosa Pine seedling.014_branches_57
+    kind: 1
+    height: 4.2849145
+    radius: 2.185412
+    trunkRadius: 0.2
+    lod0: {fileID: 4300000, guid: f47b7437c022d54459830a3ea665894f, type: 2}
+    lod1: {fileID: 4300000, guid: 712654d140d61424f9a9fd424779e7d1, type: 2}
+    lod2: {fileID: 0}
+    bark: {fileID: 2100000, guid: f44c9d2eee9a66140aa137dfbc31d166, type: 2}
+    leaves: {fileID: 2100000, guid: 9982b8ddaaef6214cba15c082dd71312, type: 2}
+    impostor: {fileID: 0}
